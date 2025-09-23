@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website</title>
+    
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"/>
+
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body> 
+    <section id="header"> 
+   <h1 class="logo">ZUXU</h1>
+    
+    <nav> 
+        <ul id="navbar">
+            <li><a  href="web.html">Home</a></li>
+            <li><a class="active"  href="shop.html">Shop</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="cart.html"><i class="fa-solid fa-cart-shopping"></i></a></li>
+        </ul>        
+    </nav>
+</section>
+
+<section id="prodetails" class="section-p1">
+    <div class="single-pro-image">
+        <img src="tt/5.avif" width="100%" id="MainImg" alt="">
+
+        <div class="small-img-group">
+            <div class="small-img-col">
+                <img src="tt/4.avif" width="100%" class="small-img" alt="">
+            </div>
+            <div class="small-img-col">
+                <img src="tt/2.avif" width="100%" class="small-img" alt="">
+            </div>
+            <div class="small-img-col">
+                <img src="tt/3.avif" width="100%" class="small-img" alt="">
+            </div>
+             <div class="small-img-col">
+                <img src="tt/1.avif" width="100%" class="small-img" alt="">
+            </div>
+        </div>
+    </div>
+    <div class="single-pro-details">
+        <h6>HOME / T-SHIRTS</h6>
+        <h4>HUBA Soma Tshirt - White</h4>
+        <h2>₨2,327.50</h2>
+        <select>
+            <option>SIZE</option>
+            <option>XL</option>
+            <option>XXL</option>
+            <option>LARGE</option>
+        </select>
+        <h4 >COLORS: WHITE</h4>
+        <input type="number" value="1">
+        <button class="normal">ADD TO CART</button>
+        
+    </div>
+</section>
+
+<section id="product1" class="section-p1">
+        <h2>RELATED COLLECTION</h2>
+        <p>UNBOUNDED COLLECTION</p>
+        <div class="pro-container">
+            <div class="pro">
+                <img src="image/tops/4.avif" alt="">
+               <div class="des">
+                     <span>HUBA</span>
+                    <h5>HUBA Ryu Shirt -Navy Blue</h5>
+                    <h4>₨2,422.50</h4>
+                </div>
+                     <a href="#" class="cart"><i class="fas fa-shopping-cart"></i></a>
+                </div>
+                <div class="pro">
+                <img src="image/hoodies/5.avif" alt="">
+               <div class="des">
+                     <span>HUBA</span>
+                    <h5>HUBA Outland Jacket - Grey</h5>
+                    <h4>₨3,102.50</h4>
+                </div>
+                     <a href="#" class="cart"><i class="fas fa-shopping-cart"></i></a>
+                </div>
+                <div class="pro">
+                <img src="image/hoodies/6.avif" alt="">
+               <div class="des">
+                     <span>HUBA</span>
+                    <h5>HUBA Eden Shirt - Black</h5>
+                    <h4>₨2,707.50</h4>
+                </div>
+                     <a href="#" class="cart"><i class="fas fa-shopping-cart"></i></a>
+                </div>
+                <div class="pro">
+                <img src="image/hoodies/7.avif" alt="">
+               <div class="des">
+                     <span>HUBA</span>
+                    <h5>HUBA Druk Jacket - True</h5>
+                    <h4>₨3,372.50</h4>
+                </div>
+                     <a href="#" class="cart"><i class="fas fa-shopping-cart"></i></a>
+    </section>
+
+<footer class="section-p1">
+
+    <div class="footer-row">
+        <div class="store-info">
+            <h4>Store</h4>
+            <p><strong>Chikkasandra Branch</strong></p>
+            <p>Chikkasandra, Hesarghatta Main Road, Bengaluru</p>
+            <p>10:00 am - 7:00 pm Daily</p>
+            <p><strong>M.G. Road Branch</strong></p>
+            <p>M.G. Road, Bengaluru</p>
+            <p>10:00 am - 7:00 pm Daily</p>
+        </div>
+        <div class="follow"> 
+            <h4>Follow us</h4>
+            <div class="icon">
+                <i class="fab fa-instagram"></i>
+                <i class="fab fa-facebook-f"></i>
+                <i class="fab fa-youtube"></i>
+            </div>
+        </div>
+    </div>
+    <div class="footer-row">
+        <h4>ABOUT</h4>
+        <a href="#">About us</a>
+        <a href="#">Delivery Information</a>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms and Conditions</a>
+        <a href="#">Contact us</a>
+    </div>
+    <div class="footer-row">
+        <h4>SHOP NOW</h4>
+        <a href="#">Latest Arrival</a>
+        <a href="#">Summer Collection</a>
+        <a href="#">Winter Collection</a>
+        <a href="#">Accessories</a>
+    </div>
+    <div class="footer-row">
+        <h4>CONTACT</h4>
+        <p><strong>Call us</strong></p>
+        <p><strong>E-mail</strong></p>
+        <a href="#">Instagram</a>
+        <a href="#">Facebook</a>
+    </div>
+    <div class="copyright">
+        <h2 class="logo">ZUXU</h2>
+        <p>© 2025 ZUXU | All rights reserved</p>
+    </div>
+</footer>
+<script>
+    var MainImg = document.getElementById("MainImg");
+    var smallimg = document.getElementsByClassName("small-img");
+    
+    smallimg[0].onclick=function(){
+        MainImg.src = smallimg[0].src;
+    }
+    smallimg[1].onclick=function(){
+        MainImg.src = smallimg[1].src;
+    }
+    smallimg[2].onclick=function(){
+        MainImg.src = smallimg[2].src;
+    }
+    smallimg[3].onclick=function(){
+        MainImg.src = smallimg[3].src;
+    }
+</script>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
